@@ -15,7 +15,7 @@ const MAX_CHARS = 199; // the gate
 // the sting, and closes on the wallet still keeping his receipt like a keepsake.
 const DRAFTS: string[] = [
   // impulse buy + cost-per-use math, the wallet keeps the receipt
-  "★★☆☆☆ At 2 a.m. he spent $212 on a bread maker \"to save on bread.\" It has made one loaf. That's a $212 loaf. I keep the receipt in my photo sleeve, like a baby picture.",
+  "★★☆☆☆ At 2 a.m. he spent $212 on a bread maker \"to save on bread.\" One loaf later, it's a $212 loaf. I keep the receipt in my photo sleeve, like a baby picture.",
   // absurd purchase vs. living situation
   "★★☆☆☆ Was there the night he bought a $340 kayak at 2 a.m. We live on the fourth floor. It's still in the box. He paid extra for express shipping.",
   // loyalty-card "savings"
